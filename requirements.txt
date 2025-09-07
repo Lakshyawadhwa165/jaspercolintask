@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+alembic
+pydantic
+python-dotenv
+uuid
+psycopg2-binary
+fastapi-keycloak-auth
+redis
+rq
